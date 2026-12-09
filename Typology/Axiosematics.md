@@ -268,24 +268,24 @@ For example, someone witnesses a conflict between two people which is the object
 
 ### 9.3 <u>Personality Types</u>:
 
-| Type  | Nickname       | Main Attitude | f1  | f2  | f3  |
-| :---- | :------------- | :-----------: | :-: | :-: | :-: |
-| $ISL$ | Formulator     |      $I$      | $S$ | $T$ | $N$ |
-| $ISV$ | Memorist       |      $I$      | $S$ | $F$ | $N$ |
-| $ESL$ | Explorer       |      $E$      | $S$ | $T$ | $N$ |
-| $ESV$ | Aesthetician   |      $E$      | $S$ | $F$ | $N$ |
-| $IPL$ | Visionary      |      $I$      | $N$ | $T$ | $S$ |
-| $IPV$ | Humanist       |      $I$      | $N$ | $F$ | $S$ |
-| $EPL$ | Forecaster     |      $E$      | $N$ | $T$ | $S$ |
-| $EPV$ | Enthusiast     |      $E$      | $N$ | $F$ | $S$ |
-| $ILS$ | Solipsist      |      $I$      | $T$ | $S$ | $F$ |
-| $ILP$ | Analyst        |      $I$      | $T$ | $N$ | $F$ |
-| $ELS$ | Empiricist     |      $E$      | $T$ | $S$ | $F$ |
-| $ELP$ | Presenter      |      $E$      | $T$ | $N$ | $F$ |
-| $IVS$ | Crusader       |      $I$      | $F$ | $S$ | $T$ |
-| $IVP$ | Romantic       |      $I$      | $F$ | $N$ | $T$ |
-| $EVS$ | Traditionalist |      $E$      | $F$ | $S$ | $T$ |
-| $EVP$ | Connector      |      $E$      | $F$ | $N$ | $T$ |
+| Type  | Nickname       | Conscious Attitude | f1  | f2  | f3  |
+| :---- | :------------- | :----------------: | :-: | :-: | :-: |
+| $ISL$ | Formulator     |        $I$         | $S$ | $T$ | $N$ |
+| $ISV$ | Memorist       |        $I$         | $S$ | $F$ | $N$ |
+| $ESL$ | Explorer       |        $E$         | $S$ | $T$ | $N$ |
+| $ESV$ | Aesthetician   |        $E$         | $S$ | $F$ | $N$ |
+| $IPL$ | Visionary      |        $I$         | $N$ | $T$ | $S$ |
+| $IPV$ | Humanist       |        $I$         | $N$ | $F$ | $S$ |
+| $EPL$ | Forecaster     |        $E$         | $N$ | $T$ | $S$ |
+| $EPV$ | Enthusiast     |        $E$         | $N$ | $F$ | $S$ |
+| $ILS$ | Solipsist      |        $I$         | $T$ | $S$ | $F$ |
+| $ILP$ | Analyst        |        $I$         | $T$ | $N$ | $F$ |
+| $ELS$ | Empiricist     |        $E$         | $T$ | $S$ | $F$ |
+| $ELP$ | Presenter      |        $E$         | $T$ | $N$ | $F$ |
+| $IVS$ | Crusader       |        $I$         | $F$ | $S$ | $T$ |
+| $IVP$ | Romantic       |        $I$         | $F$ | $N$ | $T$ |
+| $EVS$ | Traditionalist |        $E$         | $F$ | $S$ | $T$ |
+| $EVP$ | Connector      |        $E$         | $F$ | $N$ | $T$ |
 
 
 
@@ -297,9 +297,9 @@ For example, someone witnesses a conflict between two people which is the object
 Efficiency is not exclusive to Te, as it could come up from usage of different functions. For example, a Ti might take axiomatic approach to increase efficiency while Te might use existing evidences to organize such systems.
 
 
-#### ii) Is Function Stack inspired from Jung's theory?
+#### ii) Will this theory change AI-vetting in Typology Atlas?
 
-Partially. The arrangement as per level of awareness to the subject (conscious or unconscious) is directly inspired by Jung's description of how functions are differentiated in psyche, while factor of importance was taken from Socionics after evaluation.
+No. While this theory attempts to come close to Jung's original theory by stripping away modern complications, the characters or people typed on *Typology Atlas* will adhere strictly Jung's theory for *Classic Jung* evaluation and scorings. Only the nicknames are borrowed for keeping clear differences, nothing more.
 
 
 #### iii) Why Ti looks for consistency?
