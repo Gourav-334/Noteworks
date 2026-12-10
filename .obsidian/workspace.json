@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "21a69699cc7c85ef",
+        "id": "d6bfb81e229e204c",
         "type": "tabs",
         "children": [
           {
-            "id": "9db2000ea7fd3893",
+            "id": "fe22128af96e23f4",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -171,10 +171,10 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "9db2000ea7fd3893",
+  "active": "fe22128af96e23f4",
   "lastOpenFiles": [
     "Typology/Classic Jung.md",
-    "Typology/Axiosematics.md",
+    "Typology/Classic Jung.md",
     "Typology/Navrasa Enneagram.md",
     "Typology/media/Unconfirmed 677223.crdownload",
     "Typology/media/Unconfirmed 556813.crdownload",
