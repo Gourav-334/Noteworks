@@ -290,6 +290,8 @@ By his natural orientation, this person tends to view the world in form of what 
 
 ### 10.2 <u>IS(F) The </u>:
 
+While being similar to the previous type of person discussed, this type too views the world in form of what it looks like or feels like on the senses than what it literally is in its concrete form. But they aren't viewed as mechanical systems as parts or in whole. Instead they are seen in terms of values, how a certain experience of interpretation of concrete reality in form of something from his memory is valuable, or not. This person might be more prone to nostalgia than most people, and values familiarity of sensory stimulus.
+
 
 ### 10.3 <u>ES(T) The </u>:
 
