@@ -158,7 +158,7 @@ Functions which subjects supplied information to operations like organization, e
 
 ![Introverted Sensing|432](./media/hcc_si.png)
 
-*Introverted sensing* which is also known as *associative sensation* combines *introverted* attitude and function of *sensation* to produce a *subjective* attitude towards *sensory stimulus*. Using this, a subject receives the sensory stimulus from an object, but instead of being focused on the literal sensation it transmits, they associate it with what sensation their inner compass redirects them to.
+*Introverted sensing* which is also known as *associative sensation* (element of *familiarity*) combines *introverted* attitude and function of *sensation* to produce a *subjective* attitude towards *sensory stimulus*. Using this, a subject receives the sensory stimulus from an object, but instead of being focused on the literal sensation it transmits, they associate it with what sensation their inner compass redirects them to.
 
 For example, someone smears a drop of watercolor on his finger and it reminds him of the texture of oil he used to apply to his younger sister's hair in childhood. This shows a sensory association which was triggered from the object's sensation, but was ultimately handled by an inner compass of sensation.
 
@@ -167,7 +167,7 @@ For example, someone smears a drop of watercolor on his finger and it reminds hi
 
 ![Extraverted Sensing|431](./media/hcc_se.png)
 
-*Extraverted sensing* which is also known as *photographic sensation* combines *extraverted* attitude and function of *sensation* to produce an *objective* attitude towards *sensory stimulus*. Using this, a subject remains largely concentrated on the raw sensory stimulus received from an object, without being affected by the subjective association it triggers within them.
+*Extraverted sensing* which is also known as *photographic sensation* (element of *vividity*) combines *extraverted* attitude and function of *sensation* to produce an *objective* attitude towards *sensory stimulus*. Using this, a subject remains largely concentrated on the raw sensory stimulus received from an object, without being affected by the subjective association it triggers within them.
 
 For example, someone visits a popular beach spot for vacation, and when their friend later asks them about how it was, they describe the exact sensory properties of the beach. Like the water was transparent, sky was bluish, and sun was bright. This shows a leaning towards sensation as objectively perceived.
 
@@ -176,7 +176,7 @@ For example, someone visits a popular beach spot for vacation, and when their fr
 
 ![Introverted Intuition|429](./media/hcc_ni.png)
 
-*Introverted intuition* which is also known as *symbolic potential* combines *introverted* attitude and function of *intuition* to produce a *subjective* attitude towards *hidden potential*. Using this, a subject perceives hidden potential in objects based on what their inner compass shows them, and not the potential that object itself contains as subjective contents influence it.
+*Introverted intuition* which is also known as *symbolic potential* combines (element of *symbols*) *introverted* attitude and function of *intuition* to produce a *subjective* attitude towards *hidden potential*. Using this, a subject perceives hidden potential in objects based on what their inner compass shows them, and not the potential that object itself contains as subjective contents influence it.
 
 For example, someone comes to know that their friend won the marathon just before their brother's birthday, and later treating it as a divine message to them saying they must cheer up. Notice that the potential hidden in object itself wasn't given importance, but it was given to subject's own understanding or inner direction which influenced their perception.
 
@@ -185,7 +185,7 @@ For example, someone comes to know that their friend won the marathon just befor
 
 ![Extraverted Intuition|429](./media/hcc_ne.png)
 
-*Extraverted intuition* which is also known as *resource potential* combines *extraverted* attitude and function of *intuition* to produce an *objective* attitude towards *hidden potential*. Using this, a subject perceives hidden potential in object itself instead of letting their subjective influence (inner compass) affect their perception, thus being concentrated on objective information.
+*Extraverted intuition* which is also known as *resource potential* combines (element of *evolution*) *extraverted* attitude and function of *intuition* to produce an *objective* attitude towards *hidden potential*. Using this, a subject perceives hidden potential in object itself instead of letting their subjective influence (inner compass) affect their perception, thus being concentrated on objective information.
 
 For example, someone notices a bunch of discarded broken mechanical parts in a storeroom, and then perceives their collective potential to form a windmill, or even each part's individual potential to be a very critical part in expensive machineries. Notice how the potential is seen in object, and not symbolic for being affected by subject's experiences. Resource can also be living entity.
 
@@ -194,7 +194,7 @@ For example, someone notices a bunch of discarded broken mechanical parts in a s
 
 ![Introverted Thinking|429](./media/hcc_ti.png)
 
-*Introverted thinking* which is also known as *axiomatic logic* combines *introverted* attitude and function of *thinking* to produce a *subjective* attitude towards *logical reasoning*. Using this, a subject judges an object through an inner compass of logic which is established through some established principles or axioms, and the object is tested against those premises.
+*Introverted thinking* which is also known as *axiomatic logic* combines (element of *precision*) *introverted* attitude and function of *thinking* to produce a *subjective* attitude towards *logical reasoning*. Using this, a subject judges an object through an inner compass of logic which is established through some established principles or axioms, and the object is tested against those premises.
 
 For example, someone comes to know that evidences against criminal were found but he feels something is wrong because the conclusion doesn't follow from established evidences, as deduction proves it wrong. This is a case where subject feels something is wrong because its own assumptions were challenged, making such people sometimes precise yet cynical in nature.
 
@@ -203,7 +203,7 @@ For example, someone comes to know that evidences against criminal were found bu
 
 ![Extraverted Thinking|430](./media/hcc_te.png)
 
-*Extraverted thinking* which is also known as *evidential logic* combines *extraverted* attitude and function of *thinking* to produce an *objective* attitude towards *logical reasoning*. Using this, a subject judges an object through objective evidences which are established, instead of verifying it against subject's established principles.
+*Extraverted thinking* which is also known as *evidential logic* combines (element of *evidence*) *extraverted* attitude and function of *thinking* to produce an *objective* attitude towards *logical reasoning*. Using this, a subject judges an object through objective evidences which are established, instead of verifying it against subject's established principles.
 
 For example, someone makes an experiment by mixing two chemical compounds and finds the color of resulting compound to be bluish. But because it has been objectively established that it happened, she won't check against the established premises which the inner compass would have detected as something wrong for not following deductively.
 
@@ -212,7 +212,7 @@ For example, someone makes an experiment by mixing two chemical compounds and fi
 
 ![Introverted Feeling|431](./media/hcc_fi.png)
 
-*Introverted feeling* which is also known as *personal values* combines *introverted* attitude and function of *feeling* to produce a *subjective* attitude towards *values*. Using this, a subject judges an object through an inner sense of values directed by inner compass, instead of adapting to the values of other entities around the subject to judge the object.
+*Introverted feeling* which is also known as *personal values* combines (element of *morality*) *introverted* attitude and function of *feeling* to produce a *subjective* attitude towards *values*. Using this, a subject judges an object through an inner sense of values directed by inner compass, instead of adapting to the values of other entities around the subject to judge the object.
 
 For example, someone sees an adult misbehaving with a child in a public gathering, and then approaches the adult to berate him for doing so because her values go against doing so. This was a particular case where *Fi* is used, not necessarily that the subject here was primarily *Fi* user. Notice that the case was more about values over reasoning.
 
@@ -221,7 +221,7 @@ For example, someone sees an adult misbehaving with a child in a public gatherin
 
 ![Extraverted Feeling|432](./media/hcc_fe.png)
 
-*Extraverted feeling* which is also known as *collective values* combines *extraverted* attitude and function of *feeling* to produce a *objective* attitude towards *values*. Using this, a subject judges an object through the values possessed by the objective environment, instead of being guided by inner compass to realize their own. This often makes them socially very adaptable.
+*Extraverted feeling* which is also known as *collective values* combines (element of *ethics*) *extraverted* attitude and function of *feeling* to produce a *objective* attitude towards *values*. Using this, a subject judges an object through the values possessed by the objective environment, instead of being guided by inner compass to realize their own. This often makes them socially very adaptable.
 
 For example, someone witnesses a conflict between two people which is the object (the situation) in workspace, and they have to decide which of the two options he must take. So he will take this decision as per which side adheres to the collective values of the workspace. The fact about whether these values are established as a framework or not doesn't make it logical.
 
@@ -257,82 +257,36 @@ For example, someone witnesses a conflict between two people which is the object
 4. And finally the third letter is the *auxiliary function*. For example, depending on whether its $S$ or $N$, type would be represented as $IT(S)$ or $IT(N)$.
 
 
-### 9.2 <u>Personality Types</u>:
+### 9.2 <u>Function Combinations</u>:
 
-| Type    | Nickname       | Attitude | f1  | f2  | f3  |
-| :------ | :------------- | :------: | :-: | :-: | :-: |
-| $IS(T)$ | Formulator     |   $I$    | $S$ | $T$ | $N$ |
-| $IS(F)$ | Memorist       |   $I$    | $S$ | $F$ | $N$ |
-| $ES(T)$ | Explorer       |   $E$    | $S$ | $T$ | $N$ |
-| $ES(F)$ | Aesthetician   |   $E$    | $S$ | $F$ | $N$ |
-| $IN(T)$ | Visionary      |   $I$    | $N$ | $T$ | $S$ |
-| $IN(F)$ | Humanist       |   $I$    | $N$ | $F$ | $S$ |
-| $EN(T)$ | Forecaster     |   $E$    | $N$ | $T$ | $S$ |
-| $EN(F)$ | Enthusiast     |   $E$    | $N$ | $F$ | $S$ |
-| $IT(S)$ | Solipsist      |   $I$    | $T$ | $S$ | $F$ |
-| $IT(N)$ | Analyst        |   $I$    | $T$ | $N$ | $F$ |
-| $ET(S)$ | Empiricist     |   $E$    | $T$ | $S$ | $F$ |
-| $ET(N)$ | Presenter      |   $E$    | $T$ | $N$ | $F$ |
-| $IF(S)$ | Crusader       |   $I$    | $F$ | $S$ | $T$ |
-| $IF(N)$ | Romantic       |   $I$    | $F$ | $N$ | $T$ |
-| $EF(S)$ | Traditionalist |   $E$    | $F$ | $S$ | $T$ |
-| $EF(N)$ | Connector      |   $E$    | $F$ | $N$ | $T$ |
+| Superior + Auxiliary | Area Of Concern     |
+| :------------------: | :------------------ |
+|      S+T or T+S      | Concrete mechanics  |
+|      S+F or F+S      | Physical aesthetics |
+|      N+T or T+N      | Abstract concepts   |
+|      N+F or F+N      | Emotional field     |
 
 
+### 9.3 <u>Personality Types</u>:
 
-## 10. Personality Types
-
-
-### 10.1 <u>IS(T) The </u>:
-
-By his natural orientation, this person tends to view the world in form of what it looks like or feels like on the senses, and not what it literally is. It seeks to view those visual, auditory, gustatory, olfactory, or touch references as part of a mechanical system. While he sees something that is far from the preciseness of the stimulus, it still roots to see them in a systematic manner. A river passing through the mountain might be seen as a circuit wire stretching along the path, or another similar mechanical component of different form.
-
-
-### 10.2 <u>IS(F) The </u>:
-
-While being similar to the previous type of person discussed, this type too views the world in form of what it looks like or feels like on the senses than what it literally is in its concrete form. But they aren't viewed as mechanical systems as parts or in whole. Instead they are seen in terms of values, how a certain experience of interpretation of concrete reality in form of something from his memory is valuable, or not. This person might be more prone to nostalgia than most people, and values familiarity of sensory stimulus.
-
-
-### 10.3 <u>ES(T) The </u>:
-
-
-### 10.4 <u>ES(F) The </u>:
-
-
-### 10.5 <u>IN(T) The </u>:
-
-
-### 10.6 <u>IN(F) The </u>:
-
-
-### 10.7 <u>EN(T) The </u>:
-
-
-### 10.8 <u>EN(F) The </u>:
-
-
-### 10.9 <u>IT(S) The </u>:
-
-
-### 10.10 <u>IT(N) The </u>:
-
-
-### 10.11 <u>ET(S) The </u>:
-
-
-### 10.1 <u>ET(N) The </u>:
-
-
-### 10.1 <u>IF(S) The </u>:
-
-
-### 10.1 <u>IF(N) The </u>:
-
-
-### 10.1 <u>EF(S) The </u>:
-
-
-### 10.1 <u>EF(N) The </u>:
+| Type    | Nickname      | Attitude | f1  | f2  | f3  |                Psychic Orientation |
+| :------ | :------------ | :------: | :-: | :-: | :-: | ---------------------------------: |
+| $IS(T)$ | Memorist      |   $I$    | $S$ | $T$ | $N$ |  Familiarity of concrete mechanics |
+| $IS(F)$ | Nostalgist    |   $I$    | $S$ | $F$ | $N$ | Familiarity of physical aesthetics |
+| $ES(T)$ | Experiencer   |   $E$    | $S$ | $T$ | $N$ |     Vividity of concrete mechanics |
+| $ES(F)$ | Aesthetician  |   $E$    | $S$ | $F$ | $N$ |    Vividity of physical aesthetics |
+| $IN(T)$ | Prophet       |   $I$    | $N$ | $T$ | $S$ |       Symbols of abstract concepts |
+| $IN(F)$ | Romantic      |   $I$    | $N$ | $F$ | $S$ |         Symbols of emotional field |
+| $EN(T)$ | Inventionist  |   $E$    | $N$ | $T$ | $S$ |     Evolution of abstract concepts |
+| $EN(F)$ | Influencist   |   $E$    | $N$ | $F$ | $S$ |       Evolution of emotional field |
+| $IT(S)$ | Structurist   |   $I$    | $T$ | $S$ | $F$ |    Precision of concrete mechanics |
+| $IT(N)$ | Formalizer    |   $I$    | $T$ | $N$ | $F$ |     Precision of abstract concepts |
+| $ET(S)$ | Empiricist    |   $E$    | $T$ | $S$ | $F$ |     Evidence of concrete mechanics |
+| $ET(N)$ | Inferencist   |   $E$    | $T$ | $N$ | $F$ |      Evidence of abstract concepts |
+| $IF(S)$ | Archetypist   |   $I$    | $F$ | $S$ | $T$ |    Morality of physical aesthetics |
+| $IF(N)$ | Individualist |   $I$    | $F$ | $N$ | $T$ |        Morality of emotional field |
+| $EF(S)$ | Trendy        |   $E$    | $F$ | $S$ | $T$ |      Ethics of physical aesthetics |
+| $EF(N)$ | Societist     |   $E$    | $F$ | $N$ | $T$ |          Ethics of emotional field |
 
 
 
@@ -374,17 +328,12 @@ Of course! And even people with same type arrive at different conclusion. Types 
 There is no guarantee that IN will only simulate time, and that other functions can't do that. There can be different approaches to do so. For example, Ne perceives what unfolds while sticking to object's own potential. Or ET uses established formulae to predict time, though it would be judgment and not perception. Similarly Ni might use symbols as means to guide them through time.
 
 
-#### viii) Is it a good way to type from nicknames?
-
-No. Nicknames are just shorthand given to each type for easy pronounce, but using them for typing dismisses the complicated architecture of types. And thus there are chances for attenuation.
-
-
-#### ix) How to type people?
+#### viii) How to type people?
 
 While there can be different ways, best is to make tally of different behavioral characteristics of people or fictional characters for their level of consciousness and differentiation separately - for each function. And finally reach the closest type as per that.
 
 
-#### x) Is Classic Jung compatible with MBTI?
+#### ix) Is Classic Jung compatible with MBTI?
 
 No. Reason is not simply mismatch, but due to their macro primitives and black-box approach to explaining functioning. Same with Socionics. This theory tries to come closest to original Jungian theory, while trying to simplify certain concepts while keeping coherent architecture for better explanations.
 
