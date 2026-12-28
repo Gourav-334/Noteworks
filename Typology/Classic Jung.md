@@ -12,15 +12,7 @@ typologyatlas@gmail.com
 
 ## 1. Abstract
 
-**Axiosematics** is a proposed psychological typology framework developed by Typology Atlas, designed to explain individual differences in information processing through a structured system of cognitive primitives, functions, attitudes, and cognitive elements. Drawing primarily from Carl Jung's theory of psychological types, it seeks to provide a more explicit account of how individuals orient themselves towards information, perceive it, and subject it to judgment.
-
-The framework establishes two fundamental attitudes: **Introversion**, characterized by the predominance of the subjective factor, and **Extraversion**, characterized by the predominance of the objective factor. It further distinguishes between two categories of information processing: **Perceiving functions**, which apprehend information without subjecting it to judgmental operations, and **Judging functions**, which process information through organization, evaluation, and comparison. These categories comprise four fundamental functions: Sensation, Intuition, Thinking, and Feeling.
-
-Combining the two attitudes with the four functions produces eight cognitive elements: Photographic Sensation (Se), Associative Sensation (Si), Resource Potential (Ne), Symbolic Potential (Ni), Evidential Logic (Te), Axiomatic Logic (Ti), Collective Values (Fe), and Personal Values (Fi). These elements describe distinct orientations towards sensory stimuli, hidden potential, logical reasoning, and values.
-
-Beyond the fundamental cognitive elements, Axiosematics introduces three cognitive factors which are awareness, importance, and engagement—to describe how each element operates within an individual's psychological configuration. Their combinations form an eight-element architecture consisting of Character, Hobby, Ghost, Instinct, Threat, Distraction, Avoidance, and Resistance elements. This architecture produces sixteen distinct personality configurations.
-
-Axiosematics ultimately aims to offer a coherent and systematic model for understanding psychological orientation and information processing, while retaining a conceptual connection to Jungian typology and introducing its own theoretical extensions. It remains a proposed theoretical model rather than an empirically validated psychological assessment system.
+//
 
 
 
@@ -176,9 +168,9 @@ For example, someone visits a popular beach spot for vacation, and when their fr
 
 ![Introverted Intuition|429](./media/hcc_ni.png)
 
-*Introverted intuition* which is also known as *symbolic potential* combines (element of *symbols*) *introverted* attitude and function of *intuition* to produce a *subjective* attitude towards *hidden potential*. Using this, a subject perceives hidden potential in objects based on what their inner compass shows them, and not the potential that object itself contains as subjective contents influence it.
+*Introverted intuition* which is also known as *unconscious potential* (element of *hunch*) combines *introverted* attitude and function of *intuition* to produce a *subjective* attitude towards *hidden potential*. Using this, a subject perceives hidden potential in objects based on what their inner compass shows them, and not the potential that object itself contains as subjective contents influence it.
 
-For example, someone comes to know that their friend won the marathon just before their brother's birthday, and later treating it as a divine message to them saying they must cheer up. Notice that the potential hidden in object itself wasn't given importance, but it was given to subject's own understanding or inner direction which influenced their perception.
+For example, someone takes up certain environmental cues from the surrounding and develops a feeling of unease, reason behind which is not apparent at least immediately. This comes up as a gut sensation, rooting from personal psychological disposition, unconscious archive, and has lesser connection with the object and more with the subject's own buried instinctive experiences.
 
 
 ### 7.4 <u>Extraverted Intuition (EN)</u>:
@@ -237,12 +229,12 @@ For example, someone witnesses a conflict between two people which is the object
 
 ### 8.2 <u>Auxiliary Function (f2)</u>:
 
-*Auxiliary function* is a moderately differentiated & moderately conscious function. Meaning the subject is somewhat aware about using this function being subject to particular situation, i.e. *moderately conscious*. And this function supports the *superior function* to manage its operation into a manifestation that is meaningful, with a moderate differentiation from its opposing function, i.e. *moderate differentiation*. If *superior function* is perceiving type, it is judging, and vice-versa.
+*Auxiliary function* is a moderately differentiated & moderately conscious function. Meaning the subject is somewhat aware about using this function being subject to particular situation, i.e. *moderately conscious*. And this function supports the *superior function* to manage its operation into a manifestation that is meaningful, with a moderate differentiation from its opposing function, i.e. *moderate differentiation*. If *superior function* is perceiving type, it is judging, and vice-versa. Its attitude is opposite to the *superior function* too.
 
 
 ### 8.3 <u>Inferior Function (f3)</u>:
 
-*Inferior function* is a less differentiated & mostly a unconscious function. Meaning the subject is not much aware when about using this function when it does so, i.e. *lowly conscious*. And this function often comes up abruptly to compensate for the overused *primary function* along with opposing attitude, with very less differentiation from the *superior function*, i.e. *low differentiation*. Subject mistakes its usage to be attributed to *superior function*. It has the same nature as *superior function* (perceiving or judging).
+*Inferior function* is a less differentiated & mostly a unconscious function. Meaning the subject is not much aware when about using this function when it does so, i.e. *lowly conscious*. And this function often comes up abruptly to compensate for the overused *primary function* along with opposing attitude, with very less differentiation from the *superior function*, i.e. *low differentiation*. Subject mistakes its usage to be attributed to *superior function*. It has the same nature as *superior function* (perceiving or judging). Its attitude is opposite to *superior function* too.
 
 
 
@@ -269,24 +261,24 @@ For example, someone witnesses a conflict between two people which is the object
 
 ### 9.3 <u>Personality Types</u>:
 
-| Type    | Nickname      | Attitude | f1  | f2  | f3  |                Psychic Orientation |
-| :------ | :------------ | :------: | :-: | :-: | :-: | ---------------------------------: |
-| $IS(T)$ | Memorist      |   $I$    | $S$ | $T$ | $N$ |  Familiarity of concrete mechanics |
-| $IS(F)$ | Nostalgist    |   $I$    | $S$ | $F$ | $N$ | Familiarity of physical aesthetics |
-| $ES(T)$ | Experiencer   |   $E$    | $S$ | $T$ | $N$ |     Vividity of concrete mechanics |
-| $ES(F)$ | Aesthetician  |   $E$    | $S$ | $F$ | $N$ |    Vividity of physical aesthetics |
-| $IN(T)$ | Prophet       |   $I$    | $N$ | $T$ | $S$ |       Symbols of abstract concepts |
-| $IN(F)$ | Romantic      |   $I$    | $N$ | $F$ | $S$ |         Symbols of emotional field |
-| $EN(T)$ | Inventionist  |   $E$    | $N$ | $T$ | $S$ |     Evolution of abstract concepts |
-| $EN(F)$ | Influencist   |   $E$    | $N$ | $F$ | $S$ |       Evolution of emotional field |
-| $IT(S)$ | Structurist   |   $I$    | $T$ | $S$ | $F$ |    Precision of concrete mechanics |
-| $IT(N)$ | Formalizer    |   $I$    | $T$ | $N$ | $F$ |     Precision of abstract concepts |
-| $ET(S)$ | Empiricist    |   $E$    | $T$ | $S$ | $F$ |     Evidence of concrete mechanics |
-| $ET(N)$ | Inferencist   |   $E$    | $T$ | $N$ | $F$ |      Evidence of abstract concepts |
-| $IF(S)$ | Archetypist   |   $I$    | $F$ | $S$ | $T$ |    Morality of physical aesthetics |
-| $IF(N)$ | Individualist |   $I$    | $F$ | $N$ | $T$ |        Morality of emotional field |
-| $EF(S)$ | Trendy        |   $E$    | $F$ | $S$ | $T$ |      Ethics of physical aesthetics |
-| $EF(N)$ | Societist     |   $E$    | $F$ | $N$ | $T$ |          Ethics of emotional field |
+| Type    | Nickname      |  f1  |  f2  |  f3  |           Psychic Orientation |
+| :------ | :------------ | :--: | :--: | :--: | ----------------------------: |
+| $IS(T)$ | Memorist      | $IS$ | $ET$ | $EN$ | Familiarity aided by evidence |
+| $IS(F)$ | Nostalgist    | $IS$ | $EF$ | $EN$ |   Familiarity aided by ethics |
+| $ES(T)$ | Experiencer   | $ES$ | $IT$ | $IN$ |   Vividity aided by precision |
+| $ES(F)$ | Aesthetician  | $ES$ | $IF$ | $IN$ |    Vividity aided by morality |
+| $IN(T)$ | Prophet       | $IN$ | $ET$ | $ES$ |       Hunch aided by evidence |
+| $IN(F)$ | Romantic      | $IN$ | $EF$ | $ES$ |         Hunch aided by ethics |
+| $EN(T)$ | Inventionist  | $EN$ | $IT$ | $IS$ |  Evolution aided by precision |
+| $EN(F)$ | Influencist   | $EN$ | $IF$ | $IS$ |   Evolution aided by morality |
+| $IT(S)$ | Structurist   | $IT$ | $ES$ | $EF$ |   Precision aided by vividity |
+| $IT(N)$ | Formalizer    | $IT$ | $EN$ | $EF$ |  Precision aided by evolution |
+| $ET(S)$ | Empiricist    | $ET$ | $IS$ | $IF$ | Evidence aided by familiarity |
+| $ET(N)$ | Inferencist   | $ET$ | $IN$ | $IF$ |       Evidence aided by hunch |
+| $IF(S)$ | Archetypist   | $IF$ | $ES$ | $ET$ |    Morality aided by vividity |
+| $IF(N)$ | Individualist | $IF$ | $EN$ | $ET$ |   Morality aided by evolution |
+| $EF(S)$ | Trendy        | $EF$ | $IS$ | $IT$ |   Ethics aided by familiarity |
+| $EF(N)$ | Societist     | $EF$ | $IN$ | $IT$ |         Ethics aided by hunch |
 
 
 
@@ -325,7 +317,7 @@ Of course! And even people with same type arrive at different conclusion. Types 
 
 #### vii) How does IN simulates time?
 
-There is no guarantee that IN will only simulate time, and that other functions can't do that. There can be different approaches to do so. For example, Ne perceives what unfolds while sticking to object's own potential. Or ET uses established formulae to predict time, though it would be judgment and not perception. Similarly Ni might use symbols as means to guide them through time.
+There is no guarantee that IN will only simulate time, and that other functions can't do that. There can be different approaches to do so. For example, Ne perceives what unfolds while sticking to object's own potential. Or ET uses established formulae to predict time, though it would be judgment and not perception. Similarly IN might feel a strong sense of certainty or destiny which pulls them towards its end, but not being exclusive to it.
 
 
 #### viii) How to type people?
