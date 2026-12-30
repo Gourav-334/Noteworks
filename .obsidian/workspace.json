@@ -4,21 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "4eba164061e98320",
+        "id": "fb3817eea1caa5b2",
         "type": "tabs",
         "children": [
           {
-            "id": "405fc7bdea7a4ad8",
+            "id": "95d84571e27d5b4e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Typology/Classic Jung.md",
+                "file": "History/02) Indus Valley Civilization.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Classic Jung"
+              "title": "02) Indus Valley Civilization"
             }
           }
         ]
@@ -171,12 +174,17 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "405fc7bdea7a4ad8",
+  "active": "95d84571e27d5b4e",
   "lastOpenFiles": [
+    "History/01) Pre-Historic Period.md",
+    "History/02) Indus Valley Civilization.md",
+    "History",
+    "AFCAT Edition/ChatGPT {C}/Geography/03) Longitudes & Latitudes.md",
+    "AFCAT Edition/ChatGPT {C}/Economics/04) Inflation & Monetary Policy.md",
+    "AFCAT Edition/ChatGPT {C}/Economics/01) Basics Of Economics.md",
+    "Typology/Classic Jung.md",
     "Typology/media/Unconfirmed 554384.crdownload",
     "C Programming/Sololearn {C}/06) File Handling.md",
-    "Typology/Classic Jung.md",
-    "Typology/Classic Jung.md",
     "Typology/Navrasa Enneagram.md",
     "Typology/media/Unconfirmed 677223.crdownload",
     "Typology/media/Unconfirmed 556813.crdownload",
@@ -191,9 +199,7 @@
     "Typology/media/hcc_s.png",
     "Typology/media/Unconfirmed 353164.crdownload",
     "Typology/media/hcc_j.png",
-    "Typology/media/Unconfirmed 920672.crdownload",
     "Typology/media/hcc_p.png",
-    "Typology/media/Unconfirmed 258012.crdownload",
     "Typology/media/hcc_e.png",
     "Typology/media/hcc_i.png",
     "Typology/media/hcc_ti.png",
@@ -215,9 +221,6 @@
     "AFCAT Edition/ChatGPT {C}/Current Affairs/Hierarchies.md",
     "AFCAT Edition/ChatGPT {C}/Current Affairs/Strategic Alliances.md",
     "AFCAT Edition/ChatGPT {C}/Current Affairs/Personal Questions.md",
-    "Admin Auditing/03) Diagnostic Tool Applications.md",
-    "Admin Auditing/02) Resource Monitoring Applications.md",
-    "Admin Auditing/01) Crash & Error Logging Applications.md",
-    "Hardware Repairing/06) Printers (Inkjet).md"
+    "Admin Auditing/03) Diagnostic Tool Applications.md"
   ]
 }
