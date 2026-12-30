@@ -4,24 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "fb3817eea1caa5b2",
+        "id": "22f43ba47fdf969e",
         "type": "tabs",
         "children": [
           {
-            "id": "95d84571e27d5b4e",
+            "id": "2283297688668cc5",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "History/02) Indus Valley Civilization.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "02) Indus Valley Civilization"
+              "title": "New tab"
             }
           }
         ]
@@ -174,10 +167,11 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "95d84571e27d5b4e",
+  "active": "2283297688668cc5",
   "lastOpenFiles": [
-    "History/01) Pre-Historic Period.md",
+    "History/03) The Vedic Age.md",
     "History/02) Indus Valley Civilization.md",
+    "History/01) Pre-Historic Period.md",
     "History",
     "AFCAT Edition/ChatGPT {C}/Geography/03) Longitudes & Latitudes.md",
     "AFCAT Edition/ChatGPT {C}/Economics/04) Inflation & Monetary Policy.md",
@@ -220,7 +214,6 @@
     "AFCAT Edition/ChatGPT {C}/Current Affairs/Modern Wars.md",
     "AFCAT Edition/ChatGPT {C}/Current Affairs/Hierarchies.md",
     "AFCAT Edition/ChatGPT {C}/Current Affairs/Strategic Alliances.md",
-    "AFCAT Edition/ChatGPT {C}/Current Affairs/Personal Questions.md",
-    "Admin Auditing/03) Diagnostic Tool Applications.md"
+    "AFCAT Edition/ChatGPT {C}/Current Affairs/Personal Questions.md"
   ]
 }
